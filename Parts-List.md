@@ -1,4 +1,6 @@
 # Hardware used to build the remote control vehicle 
+Raspberry PI 1 (PIN OUT)
+* https://www.raspberrypi.org/documentation/usage/gpio/
 
 L293D Motor IC
 * http://www.engineersgarage.com/electronic-components/l293d-motor-driver-ic
