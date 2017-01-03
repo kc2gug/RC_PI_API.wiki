@@ -1,5 +1,4 @@
-#Hardware
-## Hardware used to build the remote control vehicle 
+# Hardware used to build the remote control vehicle 
 
 L293D Motor IC
 * http://www.engineersgarage.com/electronic-components/l293d-motor-driver-ic
